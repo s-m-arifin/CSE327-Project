@@ -1,6 +1,32 @@
-# SeekDest – Community-Driven Local Price Transparency & Place Discovery
+# SeekDest: A Community-Driven Platform for Local Price Transparency and Place Discovery
 
-CSE327 Software Engineering · Section 06 · North South University
+**North South University** · Department of Electrical and Computer Engineering
+
+## 📋 Project Information
+
+| | |
+|---|---|
+| **Project title** | SeekDest: A Community-Driven Platform for Local Price Transparency and Place Discovery |
+| **Course** | CSE327: Software Engineering |
+| **Section** | 06 |
+| **Group number** | 6 |
+| **Faculty** | AKM Iqtidar Newaz (IqN) |
+| **University** | North South University |
+| **Department** | Electrical and Computer Engineering |
+| **Semester / submission** | Final project, December 2026 |
+| **GitHub repository** | https://github.com/s-m-arifin/CSE327-Project |
+
+## 👥 Group Members (Group 6)
+
+| # | Member name | Student ID |
+|---|---|---|
+| 1 | Md. Farhan Sadiq Fahim | 2322611042 |
+| 2 | Sharif Mohmmed Arifin | 2322154042 |
+| 3 | Alfi Amin | 2311189042 |
+
+---
+
+## 📖 About the Project
 
 SeekDest helps people in an unfamiliar part of Bangladesh find out **what locals actually pay**:
 prices at tong shops, restaurants and parks, and fares for rickshaw / CNG / Leguna / bus routes.
@@ -95,3 +121,22 @@ frontend/
   src/pages/   Explore, PlaceDetail, Fares, PlaceForm, Saved, Me, Admin, Auth
 seed/seed.json demo data shared by the backend seed command and the phone demo
 ```
+
+---
+
+## ⚠️ Before deploying to a real server
+
+The defaults in `backend/seekdest/settings.py` are for development. For a public deployment, set these through environment variables and use HTTPS:
+
+- `DJANGO_SECRET_KEY` (a long random value), `DJANGO_DEBUG=0`, and `DJANGO_ALLOWED_HOSTS` (your domain)
+- In `settings.py`, restrict CORS to your front-end domain instead of `CORS_ALLOW_ALL_ORIGINS = True`
+- Serve the site over HTTPS (normally provided by the hosting platform)
+
+## 📚 More documentation
+
+- `HOW_EVERYTHING_WORKS.md`: step-by-step walkthrough of the code and the six design patterns
+- The CSE327 project report and proposal (system design: use case, ER, class and sequence diagrams) are submitted separately
+
+## 🎓 Course Information
+
+Developed by Group 6 (Section 06) for **CSE327 Software Engineering**, Department of Electrical and Computer Engineering, North South University, under the supervision of **AKM Iqtidar Newaz (IqN)**.
