@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Django (local data, never commit)
+backend/db.sqlite3
+*.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.log
+
+# Secrets and local config (frontend/.env.demo is safe and IS committed)
+.env
+.env.*
+!.env.demo
+!.env.example
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
